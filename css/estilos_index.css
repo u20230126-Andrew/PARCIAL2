@@ -1,0 +1,67 @@
+
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #e0d8f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+
+.foto-perfil {
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 4px solid #c77dff;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 0 20px #9d4edd;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
+
+
+h1 {
+    color: #e0aaff;
+    text-align: center;
+    text-shadow: 0 0 15px #c77dff;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h2 {
+    color: #c77dff;
+    border-bottom: 2px solid #5a189a;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    text-shadow: 0 0 5px #9d4edd;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+.biografia p, ol, ul {
+    background-color: rgba(26, 11, 46, 0.7);
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid #5a189a;
+    border-radius: 10px;
+    line-height: 1.6;
+    box-shadow: inset 0 0 10px #10002b;
+}
+
+strong {
+    color: #ff9e00;
+}
+
+
+a {
+    color: #ff9e00;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+a:hover {
+    color: #ffd000;
+    text-shadow: 0 0 10px #ff9e00;
+}
